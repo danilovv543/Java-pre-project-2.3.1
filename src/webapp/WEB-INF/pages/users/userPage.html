@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"
+      xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>User</title>
+</head>
+<body>
+
+<p th:text="${user.name}">NAME</p>
+<p th:text="${user.age}">AGE</p>
+<p th:text="${user.email}">EMAIL</p>
+<p th:text="${user.id}">ID</p>
+
+<hr>
+<a th:href="@{/users/edit(id=${user.id})}">Edit user</a>
+<br>
+<a th:href="@{/users}">All users</a>
+<br>
+<a th:href="@{/users/delete(id=${user.id})}">Delete user</a>
+
+</body>
+</html>
